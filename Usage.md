@@ -1,4 +1,4 @@
-##### So, you're a Java developer. That means you must like Object Oriented things! Well, so do I!
+(From https://github.com/ConradWeiser/Unofficial-Robinhood-Api)
 ---
 
 **Introduction**
