@@ -1,4 +1,4 @@
-(From https://github.com/ConradWeiser/Unofficial-Robinhood-Api)
+(From [Conrad](https://github.com/ConradWeiser/Unofficial-Robinhood-Api))
 ---
 
 **Introduction**
