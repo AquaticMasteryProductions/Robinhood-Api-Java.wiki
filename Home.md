@@ -12,7 +12,7 @@ O.K. Let's begin!
     + [Installation](#INST)
     + [Starting the API](#STAPI)
     + [Getting Market Data](#GMD)
-    + [Getting Account Data](#GAD)
+    + [Getting Account Data](#GPD)
 - [Making Orders](https://github.com/AquaticMasteryProductions/Robinhood-Api-Java/wiki/Market-Orders-(Getting,-Making,-&-Cancelling))
 - [Inner Workings](https://github.com/AquaticMasteryProductions/Robinhood-Api-Java/wiki/Behind-The-Curtain)
 - [Exceptions & Errors](#ERR)
@@ -64,7 +64,8 @@ RobinhoodApi api = new RobinhoodApi();
 //With Login
 RobinhoodApi api = new RobinhoodApi("email", "password");
 ```
-Each  [``RobinhoodApi``](https://aquaticmasteryproductions.github.io/Robinhood-Api-Java/com/ampro/robinhood/RobinhoodApi.html)  instance contains its own [``Configuration``](https://aquaticmasteryproductions.github.io/Robinhood-Api-Java/com/ampro/robinhood/Configuration.html); when logged in, the Configuration holds information about the user account & authorization token (used to authorize private data from Robinhood). An API instance can be logged in after initialization. If an unauthorized (not logged in) API instance makes a request for private account data (i.e. any account data), a [``RobinhoodNotLoggedInException``](#ERR) is thrown. A small note: neither the password or the email can be encrypted here in anyway, it just wont work, so make sure you use SSL/TLS (i.e. HTTP ***S***) if you have users enter their password and send it to your server or whatnot.
+Each  [``RobinhoodApi``](https://aquaticmasteryproductions.github.io/Robinhood-Api-Java/com/ampro/robinhood/RobinhoodApi.html)  instance contains its own [``Configuration``](https://aquaticmasteryproductions.github.io/Robinhood-Api-Java/com/ampro/robinhood/Configuration.html); when logged in, the Configuration holds information about the user account & authorization token (used to authorize private data from Robinhood). An API instance can be logged in after initialization. If an unauthorized (not logged in) API instance makes a request for private account data (i.e. any account data), a [``RobinhoodNotLoggedInException``](#ERR) is thrown. 
+*A small note: neither the password or the email can be encrypted here in anyway, it just wont work, so make sure you use SSL/TLS (i.e. HTTP ***S***) if you have users enter their password and send it to your server or whatnot.*
 
 <a name='GMD'></a>
 ### Making Requests for Data
