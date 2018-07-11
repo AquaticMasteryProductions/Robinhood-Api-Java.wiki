@@ -48,7 +48,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.github.AquaticMasteryProductions:Robinhood-Api-Java:v0.8.0-alpha'
+    implementation 'com.github.AquaticMasteryProductions:Robinhood-Api-Java:v0.8.1-alpha'
     compile group: 'io.github.openunirest', name: 'unirest-java', version: '2.2.04'
     compile 'com.google.code.gson:gson:2.8.5'
     compile group: 'org.slf4j', name: 'slf4j-simple', version: '1.7.25'
