@@ -57,7 +57,7 @@ dependencies {
 
 <a name='STAPI'></a>
 ### Basics of Using the API
-To access any data from Robinhood, you must first create an instance of the [``RobinhoodApi``](https://aquaticmasteryproductions.github.io/Robinhood-Api-Java/com/ampro/robinhood/RobinhoodApi.html) class; this can be done in one of two ways: with or without login.
+To access any data from Robinhood, you must first create an instance of the [``RobinhoodApi``](https://aquaticmasteryproductions.github.io/Robinhood-Api-Java/com/ampro/robinhood/RobinhoodApi.html) class; this can be done in one of two ways: with or without login. *(Note that this project does not currently support accounts with Multi-factor authorization, but it is high on our priority list!)*
 ```java
 //Without login
 RobinhoodApi api = new RobinhoodApi();
