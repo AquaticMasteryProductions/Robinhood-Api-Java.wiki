@@ -43,7 +43,7 @@ RequestManager rm = RequestManager.getInstance();
 RobinhoodApi api = new RobinhoodApi();
 
 //Get the paginated list of all instruments (stocks, etc) tracked by Robinhood
-InstrumentElementList list = rm.makeApiRequest(new GetAllInstruments());
+InstrumentElementList list = rm.makeApiRequest(GetAllInstruments.getDefault());
 
 //Build a PaginatedIterator with the InstrumentElementList we just got from Robinhood
 PaginatedIterator<InstrumentElement> iterator = new PaginatedIterator<>(list);
@@ -68,7 +68,7 @@ RobinhoodApi api = new RobinhoodApi();
 RequestManager rm = RequestManager.getInstance();
 
 //Get the paginated list of all instruments (stocks, etc) tracked by Robinhood
-InstrumentElementList list = rm.makeApiRequest(new GetAllInstruments());
+InstrumentElementList list = rm.makeApiRequest(GetAllInstruments.getDefault());
 
 //Instantiate the normal ArrayList to store all the values (preventing anymore pagination)
 ArrayList<InstrumentElement> purelist = new ArrayList<>();
