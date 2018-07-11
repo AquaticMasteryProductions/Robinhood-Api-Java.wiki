@@ -30,7 +30,9 @@ When requesting lists of data from Robinhood -- anything that extends the ``ApiE
 }
 ```
 You can see the response gives us three (3) bits of information: "previous", "results", and "next". You're a very smart person, I'm sure you can figure that out on your own.
+
 *"But what does this mean for programming with these responses? I want all the results not just 1/5 of them!"*
+
 Well, have we got the solution for you: ***Paginated Iteration***. The ``Paginated Iterator`` takes in an ``ApiElementList`` (and a ``Configuration`` for account data) will automatically make a request to Robinhood for the next page when the last response has been exhausted. That was a lot of jargon, let's use an example to show how the iterator can be used:
 ```java
 /* This will load all of the Instruments tracked by Robinhood into a normal ArrayList for ease of use */
