@@ -5,6 +5,11 @@ If you're considering using this wrapper, It's probably safe to assume that you'
 
 Thank you to Conrad Weiser for making the [original project](https://github.com/ConradWeiser/Unofficial-Robinhood-Api) and Sanko for making the [Unnoficial API Docs](https://github.com/sanko/Robinhood). [Thank you to all contributors, present & future; contributions are greatly appreciated.](https://github.com/AquaticMasteryProductions/Robinhood-Api-Java/graphs/contributors)
 
+__We have a [Discord](https://discordapp.com) server for the [Robninhood API
+community. Feel free to join and ask questions or chat about coding or
+whatever.](https://discord.gg/VF7FctD)__
+
+
 O.K. Let's begin!
 
 ---
