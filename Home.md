@@ -13,7 +13,7 @@ O.K. Let's begin!
     + [Starting the API](#STAPI)
     + [Getting Market Data](#GMD)
     + [Getting Account Data](#GPD)
-- [Making Orders](https://github.com/AquaticMasteryProductions/Robinhood-Api-Java/wiki/Market-Orders-(Getting,-Making,-&-Cancelling))
+- [Endpoint Data](https://github.com/AquaticMasteryProductions/Robinhood-Api-Java/wiki/Endpoint-Data)
 - [Inner Workings](https://github.com/AquaticMasteryProductions/Robinhood-Api-Java/wiki/Behind-The-Curtain)
 - [Exceptions & Errors](#ERR)
 - See something missing or want more detail? Tell us [here](https://github.com/AquaticMasteryProductions/Robinhood-Api-Java/issues/new?template=documentation-request.md)
