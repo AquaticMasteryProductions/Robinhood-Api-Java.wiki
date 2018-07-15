@@ -89,7 +89,7 @@ MSFT
 ```
 *Woohoo* We have connected to Robinhood successfully! Now let's move on to getting private data
 
-<sub>\* Note: Methods that do not require authorization are being converted to static methods as of v0.8.2 (unreleased).</sub>
+<sub>\* Note: Methods that do not require authorization are likely to be converted to static methods after v0.8.3 (unreleased).</sub>
 
 <a name='GPD'></a>
 #### Making Requests for Private Data
