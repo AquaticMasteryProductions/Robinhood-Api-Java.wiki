@@ -3,7 +3,7 @@
 ### Introduction
 If you're considering using this wrapper, It's probably safe to assume that you're looking to build a system using the Robinhood investing service in some way or another, you're also likely interested in the stock market & programming, so we won't dwaddle on explaining terminology in detail. Most of the details pertaining to API responses come from <em>the</em> [Unofficial Robinhood API](https://github.com/sanko/Robinhood) and as such we will refer to their documentation when possible.
 
-Thank you to Conrad Weiser for making the [original project](https://github.com/ConradWeiser/Unofficial-Robinhood-Api) and Sanko for making the [Unnoficial API Docs](https://github.com/sanko/Robinhood).
+Thank you to Conrad Weiser for making the [original project](https://github.com/ConradWeiser/Unofficial-Robinhood-Api) and Sanko for making the [Unnoficial API Docs](https://github.com/sanko/Robinhood). [Thank you to all contributors, present & future; contributions are greatly appreciated.](https://github.com/AquaticMasteryProductions/Robinhood-Api-Java/graphs/contributors)
 
 O.K. Let's begin!
 
