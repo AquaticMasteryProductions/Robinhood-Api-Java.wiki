@@ -18,10 +18,10 @@ We're pretty open to coding styles here, everyone has their preferred way to wri
 1. Classes, Methods, ``for``, ``if``, ``while``, etc should have end-of-line curly braces. We know it looks so *minimalistic* without them, but it helps code reading a ton!
     ```java
 	class Foo {
-		void method() {
-			if (true) {
-			}
+	    void method() {
+	        if (true) {
 		}
+	    }
 	}
     ```
 2. Try your best to keep lines under ``80`` characters and *must* be under
