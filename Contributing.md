@@ -9,9 +9,10 @@ a few guidelines:
 - [External Dependecies](#DEPEN)
 - [JUnit Tests](#UNIT)
 
+Note: Since the source code is constantly being updated, we won't blame your if your contribution is a few commits behind (unless it's a big  change). Whenever possible, we will update the needed parts, just don't make it too much work.
+
 <a name='PRET'></a>
 ## Prettyness
-- Since the source code is constantly being updated, we won't blame your if your contribution is a few commits behind (unless it's a big  change). Whenever possible, we will update the needed parts, just don't make it too much work.
  - We're pretty open to coding styles here, everyone has their preferred way to write, but at some point...*ya gotta look consistant*:
     1. Classes, Methods, ``for``, ``if``, ``while``, etc should have end-of-line curly braces. We know it looks so *minimalistic* without them, but it helps code reading a ton!
     ```java
