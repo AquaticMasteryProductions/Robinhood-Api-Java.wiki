@@ -23,6 +23,7 @@ O.K. Let's begin!
 - [Endpoint Data](https://github.com/AquaticMasteryProductions/Robinhood-Api-Java/wiki/Endpoint-Data)
 - [Inner Workings](https://github.com/AquaticMasteryProductions/Robinhood-Api-Java/wiki/Behind-The-Curtain)
 - [Exceptions & Errors](#ERR)
+- [Contributing](https://github.com/AquaticMasteryProductions/Robinhood-Api-Java/wiki/Contributing)
 - See something missing or want more detail? Tell us [here](https://github.com/AquaticMasteryProductions/Robinhood-Api-Java/issues/new?template=documentation-request.md)
 ---
 
