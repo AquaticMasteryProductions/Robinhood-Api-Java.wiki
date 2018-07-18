@@ -36,6 +36,7 @@ To install & use the Robinhood API, you can either install the latest [release](
 *The Robinhood API Depends on these projects & packages*
 - [Open Unirest](https://github.com/OpenUnirest/unirest-java)
 - [Google's Gson](https://github.com/google/gson)
+- [Apache Commons IO](https://commons.apache.org/proper/commons-io/)
 - [Simple Logger For java (SL4J) (optional)](https://www.slf4j.org)
 
 Sample Gradle build:
