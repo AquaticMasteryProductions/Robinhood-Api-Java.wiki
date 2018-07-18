@@ -117,7 +117,7 @@ If you use an external library, it should be available from the maven/gradle rep
 
 <a name='UNIT'></a>
 ## JUnit
-If you add *anything*, make sure you test it with JUnit tests. If there isn't a JUnit class testing what you've made, make one before you send the pull request. If you are unfamiliar with JUnit, there are many examples in the ``src/test/java`` path. To run the tests on the command line (or if you have gradle integration) use ``gradle test`` (or ``gradlew`` if you are using the wrapper).
+If you add *anything*, make sure you test it with JUnit tests. If there isn't a JUnit class testing what you've made, make one before you send the pull request. If you are unfamiliar with JUnit, there are many examples in the ``src/test/java`` path. To run the tests on the command line (or if you have gradle integration) use ``gradle test`` (or ``gradlew`` if you are using the wrapper). JUnit classes/methods do not require documentation, but as always docs are very appreciated.
 
 ---
 
