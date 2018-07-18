@@ -1,3 +1,4 @@
+
 ### Thank you in advance for contributing! 
 [See everyone who has helped so far!](https://github.com/AquaticMasteryProductions/Robinhood-Api-Java/graphs/contributors)
 
@@ -13,8 +14,8 @@ Note: Since the source code is constantly being updated, we won't blame your if 
 
 <a name='PRET'></a>
 ## Prettyness
- - We're pretty open to coding styles here, everyone has their preferred way to write, but at some point...*ya gotta look consistant*:
-    1. Classes, Methods, ``for``, ``if``, ``while``, etc should have end-of-line curly braces. We know it looks so *minimalistic* without them, but it helps code reading a ton!
+We're pretty open to coding styles here, everyone has their preferred way to write, but at some point...*ya gotta look consistant*:
+1. Classes, Methods, ``for``, ``if``, ``while``, etc should have end-of-line curly braces. We know it looks so *minimalistic* without them, but it helps code reading a ton!
     ```java
 	class Foo {
 		void method() {
@@ -23,7 +24,7 @@ Note: Since the source code is constantly being updated, we won't blame your if 
 		}
 	}
     ```
-    4. Try your best to keep lines under ``80`` characters and *must* be under
+2. Try your best to keep lines under ``80`` characters and *must* be under
     ``90``. Yes, most moitors can handle plenty more text than that,
     but side-by-side views get to be a PItA when the lines are too long.
     If you use any modern IDE it's super easy to set an automatic
@@ -31,29 +32,29 @@ Note: Since the source code is constantly being updated, we won't blame your if 
     If a method or constructor is called and it ends up being too long,
     let it span across multiple lines.  
     *<sub>We know there are many classes & methods with stupidly long names, we're working on fixing that.</sub>
-	    ```java
-	    protected static syncronized SuperCoolObject
-	    superCoolMethod(int a, int b, boolean YOUCANTHANDLETHETRUTH) {
-	    }
-	    
-	    protected static syncronized SuperCoolObject superCoolMethod()
-	    throws Exception {
-	    }
+    ```java
+    protected static syncronized SuperCoolObject
+    superCoolMethod(int a, int b, boolean YOUCANTHANDLETHETRUTH) {
+    }
+    
+    protected static syncronized SuperCoolObject superCoolMethod()
+    throws Exception {
+    }
 
-	    Thing thisThing = new Thing(param, other param,
-	                                more param, so much param);
-	    
-	    thisThing.superCoolMethod(
-	                "Wow this param is such a stupid long string wow...maybe too long?"
-	    );
-	    ```
-    5. Some small things that don't deserve their own number:
-	    - Ternary operators are fine (& pretty when sized correctly).
-	     ```java
-	    return this.hasString() ? this.string : "backup";
-	    ```
-		- If you find anything in the existing code, feel free to correct or point
-    it out, nobody's perfect...
+    Thing thisThing = new Thing(param, other param,
+                                more param, so much param);
+    
+    thisThing.superCoolMethod(
+                "Wow this param is such a stupid long string wow...maybe too long?"
+    );
+    ```
+3. Some small things that don't deserve their own number:
+	- Ternary operators are fine (& pretty when sized correctly).
+     ```java
+    return this.hasString() ? this.string : "backup";
+   ```
+   
+If you find anything in the existing code, feel free to correct or point it out, nobody's perfect.
     
 <a name='DOCS'></a>
 ## Documentation
@@ -68,6 +69,15 @@ Classes & methods must have docs, unless they are *incredibly* intuitive (e.g. `
  * (since is optional but appreciated. Just use the version of the last release)
  */
 class Foo {
+	/** How many foos are there? */
+	public static int NUM_FOO;
+	
+	/** The name of the foo */
+	private String name;
+	
+	/** The fooness of the foo */
+	private String fooness;
+	
 	/**
 	 * Construct a Foo instance with a predefined name
 	 * and fooness.
@@ -108,6 +118,8 @@ If you use an external library, it should be available from the maven/gradle rep
 <a name='UNIT'></a>
 ## JUnit
 If you add *anything*, make sure you test it with JUnit tests. If there isn't a JUnit class testing what you've made, make one before you send the pull request. If you are unfamiliar with JUnit, there are many examples in the ``src/test/java`` path. To run the tests on the command line (or if you have gradle integration) use ``gradle test`` (or ``gradlew`` if you are using the wrapper).
+
+---
 
 Thank you for your hard work and contributions,
 -AMPro team
