@@ -88,7 +88,7 @@ Here is an example of how to use an API instance to get public market data from 
 //Instantiate an API instance, no need to log in
 RobinhoodApi api = new RobinhoodApi();
 //Get a market quote from Robinhood for Microsoft (MSFT)
-TickerQuoteElement msft = api.getQuoteByTicker("MSFT"); 
+TickerQuote msft = api.getQuoteByTicker("MSFT"); 
 //Print out some details 
 System.out.println( msft.getSymbol() + "\n" + msft.getAskPrice() );
 ```
@@ -109,13 +109,13 @@ Making requests for private (account) data is *much much* harder...just kidding 
 RobinhoodApi api = new RobinhoodApi("coolgal@email.ninja", "superSecretePassword");
 
 //Get the user's basic info (name & url links to other information)
-BasicUserInfoElement basicInfo = api.getBasicUserInfo();
+BasicUserInfo basicInfo = api.getBasicUserInfo();
 //Then get the user's Positions (help stocks)
-List<PositionElement> positions = api.getAccountPositions(); 
+List<Position> positions = api.getAccountPositions(); 
 
 //Then print out the user's first name and all their help stocks
 System.out.println(basicInfo.getFirstName() + "'s owned Stocks:");
-positions.forEach(positionElement -> {  
+positions.forEach(position -> {  
 	String stockName = positionElement.getInstrumentElement().getSimpleName();  
 	System.out.println(stockName + " : " + positionElement.quantity);
 });
