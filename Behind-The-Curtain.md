@@ -42,12 +42,12 @@ RequestManager rm = RequestManager.getInstance();
 RobinhoodApi api = new RobinhoodApi();
 
 //Get the paginated list of all instruments (stocks, etc) tracked by Robinhood
-InstrumentElementList list = rm.makeApiRequest(GetAllInstruments.getDefault());
+InstrumentList list = rm.makeApiRequest(GetAllInstruments.getDefault());
 
 //Build a PaginatedIterator with the InstrumentElementList we just got from Robinhood
-PaginatedIterator<InstrumentElement> iterator = new PaginatedIterator<>(list);
+PaginatedIterator<Instrument> iterator = new PaginatedIterator<>(list);
 //Instantiate the normal ArrayList to store all the values (preventing anymore pagination)
-ArrayList<InstrumentElement> purelist = new ArrayList<>();
+ArrayList<Instrument> purelist = new ArrayList<>();
 
 //Loop though the paginated iterator and add each value to pureList
 while (iterator.hasNext()) {
@@ -67,12 +67,12 @@ RobinhoodApi api = new RobinhoodApi();
 RequestManager rm = RequestManager.getInstance();
 
 //Get the paginated list of all instruments (stocks, etc) tracked by Robinhood
-InstrumentElementList list = rm.makeApiRequest(GetAllInstruments.getDefault());
+InstrumentList list = rm.makeApiRequest(GetAllInstruments.getDefault());
 
 //Instantiate the normal ArrayList to store all the values (preventing anymore pagination)
-ArrayList<InstrumentElement> purelist = new ArrayList<>();
+ArrayList<Instrument> purelist = new ArrayList<>();
 
-//Build a PaginatedIterable with the InstrumentElementList we just got from Robinhood
+//Build a PaginatedIterable with the InstrumentList we just got from Robinhood
 //Loop though the paginated iterator and add each value to pureList
 api.buildIterable(list).forEach( element -> purelist.add(iterator.next() );
   
