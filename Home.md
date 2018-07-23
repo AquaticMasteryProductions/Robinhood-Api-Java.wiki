@@ -77,7 +77,7 @@ RobinhoodApi api = new RobinhoodApi("email", "password");
 ```
 Each  [``RobinhoodApi``](https://aquaticmasteryproductions.github.io/Robinhood-Api-Java/com/ampro/robinhood/RobinhoodApi.html)  instance contains its own [``Configuration``](https://aquaticmasteryproductions.github.io/Robinhood-Api-Java/com/ampro/robinhood/Configuration.html); when logged in, the Configuration holds information about the user account & authorization token -- used to access private data from Robinhood. If an unauthorized (not logged in) API instance makes a request for private account data (i.e. any account data), a [``RobinhoodNotLoggedInException``](#ERR) is thrown. An API instance can be logged in at anytime after initialization with [``RobinhoodApi.login(email, password)``](https://aquaticmasteryproductions.github.io/Robinhood-Api-Java/com/ampro/robinhood/RobinhoodApi.html#login-java.lang.String-java.lang.String-).
 
-[Click here for more information on logging in, Configurations, & Multi/Two-Factor Authorization accounts](https://github.com/AquaticMasteryProductions/Robinhood-Api-Java/wiki/Behind-The-Curtain)
+[Click here for more information on logging in, Configurations, & Multi/Two-Factor Authentication accounts](https://github.com/AquaticMasteryProductions/Robinhood-Api-Java/wiki/Behind-The-Curtain)
  
 *__A small note__: neither the password or the email can be encrypted here in anyway, it just wont work, so make sure you use SSL/TLS (i.e. HTTP ***S***) if you have users enter their password and send it to your server or whatnot.*
 
