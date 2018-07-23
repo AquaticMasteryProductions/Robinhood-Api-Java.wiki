@@ -1,3 +1,4 @@
+
 <a name='HOME'></a>
 ## Welcome to the (Unofficial) Robinhood Java Api!
 ### Introduction
@@ -67,15 +68,18 @@ dependencies {
 
 <a name='STAPI'></a>
 ### Basics of Using the API
-To access any data from Robinhood, you must first create an instance of the [``RobinhoodApi``](https://aquaticmasteryproductions.github.io/Robinhood-Api-Java/com/ampro/robinhood/RobinhoodApi.html) class; this can be done in one of two ways: with or without login. *(Note that this project does not currently support accounts with Multi-factor authorization, but it is high on our priority list!)*
+To access any data from Robinhood, you must first create an instance of the [``RobinhoodApi``](https://aquaticmasteryproductions.github.io/Robinhood-Api-Java/com/ampro/robinhood/RobinhoodApi.html) class; this can be done in one of two ways: with or without login.
 ```java
 //Without login
 RobinhoodApi api = new RobinhoodApi();
-//With Login
+//With Login (THIS DOSE NOT WORK WITH MULTI/TWO-FACTOR AUTHORIZATION)
 RobinhoodApi api = new RobinhoodApi("email", "password");
 ```
-Each  [``RobinhoodApi``](https://aquaticmasteryproductions.github.io/Robinhood-Api-Java/com/ampro/robinhood/RobinhoodApi.html)  instance contains its own [``Configuration``](https://aquaticmasteryproductions.github.io/Robinhood-Api-Java/com/ampro/robinhood/Configuration.html); when logged in, the Configuration holds information about the user account & authorization token (used to authorize private data from Robinhood). An API instance can be logged in after initialization. If an unauthorized (not logged in) API instance makes a request for private account data (i.e. any account data), a [``RobinhoodNotLoggedInException``](#ERR) is thrown. 
-*A small note: neither the password or the email can be encrypted here in anyway, it just wont work, so make sure you use SSL/TLS (i.e. HTTP ***S***) if you have users enter their password and send it to your server or whatnot.*
+Each  [``RobinhoodApi``](https://aquaticmasteryproductions.github.io/Robinhood-Api-Java/com/ampro/robinhood/RobinhoodApi.html)  instance contains its own [``Configuration``](https://aquaticmasteryproductions.github.io/Robinhood-Api-Java/com/ampro/robinhood/Configuration.html); when logged in, the Configuration holds information about the user account & authorization token -- used to access private data from Robinhood. If an unauthorized (not logged in) API instance makes a request for private account data (i.e. any account data), a [``RobinhoodNotLoggedInException``](#ERR) is thrown. An API instance can be logged in at anytime after initialization with [``RobinhoodApi.login(email, password)``](https://aquaticmasteryproductions.github.io/Robinhood-Api-Java/com/ampro/robinhood/RobinhoodApi.html#login-java.lang.String-java.lang.String-).
+
+[Click here for more information on logging in, Configurations, & Multi/Two-Factor Authorization accounts](https://github.com/AquaticMasteryProductions/Robinhood-Api-Java/wiki/Behind-The-Curtain)
+ 
+*__A small note__: neither the password or the email can be encrypted here in anyway, it just wont work, so make sure you use SSL/TLS (i.e. HTTP ***S***) if you have users enter their password and send it to your server or whatnot.*
 
 <a name='GMD'></a>
 ### Making Requests for Data
@@ -134,6 +138,6 @@ Wow... Coolgal is ballin... -- anyway, you are now ready to dive into the Robinh
 | Name | Desctription |
 |--|--|
 |[RobinhoodApiException](https://aquaticmasteryproductions.github.io/Robinhood-Api-Java/com/ampro/robinhood/throwables/RobinhoodApiException.html "class in com.ampro.robinhood.throwables")| A generic exception thrown when an error occurrs within the API wrapper| 
-|[RobinhoodNotLoggedInException](https://aquaticmasteryproductions.github.io/Robinhood-Api-Java/com/ampro/robinhood/throwables/RobinhoodNotLoggedInException.html "class in com.ampro.robinhood.throwables")| Thrown at RunTime if an unauthorized instance tries to get account data [(see logging in)](#STAPI)
+|[RobinhoodNotLoggedInException](https://aquaticmasteryproductions.github.io/Robinhood-Api-Java/com/ampro/robinhood/throwables/RobinhoodNotLoggedInException.html "class in com.ampro.robinhood.throwables")| Thrown at RunTime if an unauthorized instance tries to get account data [(see login)](#STAPI)
 [TickerNotFoundException](https://aquaticmasteryproductions.github.io/Robinhood-Api-Java/com/ampro/robinhood/throwables/TickerNotFoundException.html "class in com.ampro.robinhood.throwables") | Thrown if the requested [ticker](https://www.investopedia.com/ask/answers/12/what-is-a-stock-ticker.asp) was not found on Robinhood
 |[RequestTooLargeException](https://aquaticmasteryproductions.github.io/Robinhood-Api-Java/com/ampro/robinhood/throwables/RequestTooLargeException.html "class in com.ampro.robinhood.throwables") | An exception for API query requests that are too large (e.g. 20000 [ticker](https://www.investopedia.com/ask/answers/12/what-is-a-stock-ticker.asp)  request)
