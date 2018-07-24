@@ -1,10 +1,46 @@
 <a name='home'></a>
 If you were wondering what goes on under the hood of a RobinhoodApi instance, here ya go.
 
-
+- [Multi/Two-Factor Authentication Login](#MFA)
 - [ApiMethods, RequestManager, & Unirest](#HTTP)
 - [Pagination & Paginated Iteration](#PAGE)
 
+<a name='MFA'></a>
+## Multifactor Authentication
+Robinhood users are able to use Multi-factor (also called Two-factor) authentication to protect their accounts. This is a great, and rather standard, feature -- but it makes Api logging in a little more challenging. As of RobinhoodApi v0.8.4 (*unreleased*, [see this commit](https://github.com/AquaticMasteryProductions/Robinhood-Api-Java/commit/f0d87bdfee5312cee3aa007b93fb601bf298380a)), we are now able to login with accounts that use multi-factor logins.
+
+If you're familiar with the RobinhoodApi, you might be used to logging in like this:
+```java
+RobinhoodApi api = new RobinhoodApi("email", "password");
+//or this
+RobinhoodApi api = new RobinhoodApi();
+api.login("email", "password");
+```
+This works great; it's nice and concise. It does not, however, work with multif-factor authentication (henceforth referred to as MFA). If the account is known to not use MFA, the above methods will be fine, but if it isn't already known those methods may fail. To get around this, we must first check whether the user has MFA enabled:
+```java
+//Make an API instance
+RobinhoodApi api = new RobinhoodApi();
+//Request information about authentication requirments
+AuthorizationData authData = api.loadAuthData("email","password");
+//Check if the user has MFA enabled
+if (authData.requiresMfa()) {
+	System.out.println("This account requires MFA");
+}
+```
+If the returned ``authData`` does not requires MFA, it will already hold an token and the instance will automatically login. If MFA *is* required, the user will need to input the generated authentication code in order to complete the login (either from a third party app like Authy, or through sms text). Here is an example using JOptionPane:
+```java
+//Make an API instance
+RobinhoodApi api = new RobinhoodApi();
+//Request information about authentication requirments
+AuthorizationData authData = api.loadAuthData("email","password");
+//Check if the user has MFA enabled
+if (authData != null && authData.requiresMfa()) {
+	String code = JOptionPane.showInputDialog("Code:");
+	LoginStatus status = api.loginMfa("email", "password", code);
+	status.println();
+}
+```
+This will (...or at least *should*) prompt the user to input a MFA code, then use that code to complete the login process. You may notice that MFA is a lot less clean than non-MFA login; you even have to check for ``null``, ew.
 <a name='HTTP'></a>
 ## Communicating with Robinhood through REST
 
@@ -23,7 +59,7 @@ When requesting lists of data from Robinhood -- anything that extends the ``ApiE
         "market" : "https://api.robinhood.com/markets/XNAS/",
         "name" : "Spring Bank Pharmaceuticals, Inc. Common Stock"
     },
-        ...
+    ...
     ],
     "next": "https://api.robinhood.com/instruments/?cursor=cD04NjUz"
 }
